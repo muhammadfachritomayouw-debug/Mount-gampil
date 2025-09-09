@@ -1,0 +1,80 @@
+-- Load Rayfield UI
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+-- Buat Window
+local Window = Rayfield:CreateWindow({
+   Name = "Mount gampil (free)  ||  By TestTeam",
+   LoadingTitle = "Sabar...",
+   LoadingSubtitle = "by TestTeam",
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = nil,
+      FileName = "TeleportCPReset"
+   }
+})
+
+-- Buat Tab Teleport & Reset
+local TeleportTab = Window:CreateTab("Teleport", 4483362458)
+local ResetTab = Window:CreateTab("Reset", 4483362458)
+
+-- Variabel Looping & Delay
+local looping = false
+local teleportDelay = 2
+local resetDelay = 5
+
+-- Daftar koordinat (isi dengan posisi asli game kamu)
+local checkpoints = {
+   Basecamp = Vector3.new(570, 373, 145),
+   CP1 = Vector3.new(56, 479, 377),
+   CP2 = Vector3.new(-196, 331, 383),
+   CP3 = Vector3.new(-375, 424, -182),
+   CP4 = Vector3.new(-395, 558, -557),
+   CP5 = Vector3.new(324, 195, -608),
+   Summit = Vector3.new(364, 433, -1245)
+}
+
+-- Buat tombol Teleport manual (urutan rapi)
+local order = {"Basecamp", "CP1", "CP2", "CP3", "CP4", "CP5", "Summit"}
+for _, name in ipairs(order) do
+   TeleportTab:CreateButton({
+      Name = "Teleport ke " .. name,
+      Callback = function()
+         local player = game.Players.LocalPlayer
+         if player and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+            player.Character.HumanoidRootPart.CFrame = CFrame.new(checkpoints[name])
+         end
+      end,
+   })
+end
+
+-- Tombol Start Loop (Basecamp -> Summit + Reset)
+ResetTab:CreateButton({
+   Name = "Start Loop (Basecamp -> Summit + Reset)",
+   Callback = function()
+      looping = true
+      while looping do
+         local player = game.Players.LocalPlayer
+         if player and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+            -- Teleport Basecamp
+            player.Character.HumanoidRootPart.CFrame = CFrame.new(checkpoints["Basecamp"])
+            task.wait(teleportDelay)
+
+            -- Teleport Summit
+            player.Character.HumanoidRootPart.CFrame = CFrame.new(checkpoints["Summit"])
+            task.wait(teleportDelay)
+
+            -- Reset karakter
+            player:LoadCharacter()
+            task.wait(resetDelay)
+         end
+      end
+   end,
+})
+
+-- Tombol Stop Loop
+ResetTab:CreateButton({
+   Name = "Stop Loop",
+   Callback = function()
+      looping = false
+   end,
+})
