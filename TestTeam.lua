@@ -1312,10 +1312,10 @@ WindUI:AddTheme({
 WindUI.TransparencyValue = 0.2
 
 local Window = WindUI:CreateWindow({
-    Title = "Legend Hub X fish it",
+    Title = "TestTeam Hub | Only Test",
     Icon = "crown",
-    Author = "By DarkHub",
-    Folder = "Legend",
+    Author = "TestTeam | Only Test",
+    Folder = "TestTeam",
     Size = UDim2.fromOffset(400, 200),
     Transparent = true,
     Theme = "Royal Void",
@@ -1331,7 +1331,7 @@ local Window = WindUI:CreateWindow({
 })
 
 Window:EditOpenButton({
-    Title = "LegendHub",
+    Title = "TestTeam",
     Icon = "star",
     CornerRadius = UDim.new(0,30),
     StrokeThickness = 2,
@@ -1349,7 +1349,7 @@ local myConfig = ConfigManager:CreateConfig("LegendConfig")
 WindUI:SetNotificationLower(true)
 
 WindUI:Notify({
-    Title = "LegendHub",
+    Title = "TestTeam Hub",
     Content = "All Features Loaded!",
     Duration = 5,
     Image = "square-check-big"
@@ -4984,3 +4984,4 @@ HookTab:Section({
     Opened = true
 
 })
+
