@@ -1312,9 +1312,9 @@ WindUI:AddTheme({
 WindUI.TransparencyValue = 0.2
 
 local Window = WindUI:CreateWindow({
-    Title = "TestTeam Hub | Only Test",
+    Title = "Vionix Hub | Fish It",
     Icon = "crown",
-    Author = "TestTeam | Only Test",
+    Author = "By TestTeam79",
     Folder = "TestTeam",
     Size = UDim2.fromOffset(400, 200),
     Transparent = true,
@@ -1331,7 +1331,7 @@ local Window = WindUI:CreateWindow({
 })
 
 Window:EditOpenButton({
-    Title = "TestTeam",
+    Title = "Vionix Hub",
     Icon = "star",
     CornerRadius = UDim.new(0,30),
     StrokeThickness = 2,
@@ -1349,7 +1349,7 @@ local myConfig = ConfigManager:CreateConfig("LegendConfig")
 WindUI:SetNotificationLower(true)
 
 WindUI:Notify({
-    Title = "TestTeam Hub",
+    Title = "Vionix Hub",
     Content = "All Features Loaded!",
     Duration = 5,
     Image = "square-check-big"
@@ -4984,4 +4984,5 @@ HookTab:Section({
     Opened = true
 
 })
+
 
