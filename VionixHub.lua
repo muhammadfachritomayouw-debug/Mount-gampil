@@ -1292,33 +1292,35 @@ end
 
 
 WindUI:AddTheme({
-    Name = "Royal Void",
-    Accent = WindUI:Gradient({
-        ["0"]   = { Color = Color3.fromHex("#FF3366"), Transparency = 0 },  -- Merah Cerah
-        ["50"]  = { Color = Color3.fromHex("#1E90FF"), Transparency = 0 },  -- biru Cerah
-        ["100"] = { Color = Color3.fromHex("#9B30FF"), Transparency = 0 },  -- Ungu Terang
-    }, {
-        Rotation = 45,
-    }),
+    Name = "Vionix Dark",
 
-    Dialog = Color3.fromHex("#0A0011"),         -- Latar hitam ke ungu gelap
-    Outline = Color3.fromHex("#1E90FF"),        -- Pinggir biru Cerah
-    Text = Color3.fromHex("#FFE6FF"),           -- Putih ke ungu muda
-    Placeholder = Color3.fromHex("#B34A7F"),    -- Ungu-merah pudar
-    Background = Color3.fromHex("#050008"),     -- Hitam pekat dengan nuansa ungu
-    Button = Color3.fromHex("#FF00AA"),         -- Merah ke ungu neon
-    Icon = Color3.fromHex("#0066CC")            -- Aksen biru
+Accent = WindUI:Gradient({
+    ["0"]   = { Color = Color3.fromHex("#7A1E1E"), Transparency = 0 }, -- Merah tua gelap
+    ["50"]  = { Color = Color3.fromHex("#9B2C2C"), Transparency = 0 }, -- Merah medium
+    ["100"] = { Color = Color3.fromHex("#B83A3A"), Transparency = 0 }, -- Merah highlight (soft)
+}, {
+    Rotation = 45,
+}),
+
+Dialog = Color3.fromHex("#0B0B0D"),        -- Hitam pekat (netral, nyaman)
+Outline = Color3.fromHex("#3A1418"),       -- Border merah gelap
+Text = Color3.fromHex("#F2EAEA"),          -- Putih hangat (tidak silau)
+Placeholder = Color3.fromHex("#7A4A4A"),   -- Abu-merah pudar
+Background = Color3.fromHex("#070708"),    -- Background utama (super dark)
+Button = Color3.fromHex("#8B1E1E"),        -- Tombol merah tua
+Icon = Color3.fromHex("#A62626"),           -- Icon merah fokus
 })
-WindUI.TransparencyValue = 0.2
+
+WindUI.TransparencyValue = 0.15
 
 local Window = WindUI:CreateWindow({
     Title = "Vionix Hub | Fish It",
-    Icon = "crown",
+    Icon = "rbxassetid://118406754216667",
     Author = "By TestTeam79",
     Folder = "TestTeam",
     Size = UDim2.fromOffset(400, 200),
     Transparent = true,
-    Theme = "Royal Void",
+    Theme = "Vionix Dark",
     KeySystem = false,
     ScrollBarEnabled = true,
     HideSearchBar = true,
@@ -1332,7 +1334,7 @@ local Window = WindUI:CreateWindow({
 
 Window:EditOpenButton({
     Title = "Vionix Hub",
-    Icon = "star",
+    Icon = "rbxassetid://118406754216667",
     CornerRadius = UDim.new(0,30),
     StrokeThickness = 2,
     Color = ColorSequence.new({
@@ -4984,5 +4986,6 @@ HookTab:Section({
     Opened = true
 
 })
+
 
 
