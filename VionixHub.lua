@@ -1292,26 +1292,25 @@ end
 
 
 WindUI:AddTheme({
-    Name = "Vionix Dark",
-
-Accent = WindUI:Gradient({
-    ["0"]   = { Color = Color3.fromHex("#7A1E1E"), Transparency = 0 }, -- Merah tua gelap
-    ["50"]  = { Color = Color3.fromHex("#9B2C2C"), Transparency = 0 }, -- Merah medium
-    ["100"] = { Color = Color3.fromHex("#B83A3A"), Transparency = 0 }, -- Merah highlight (soft)
-}, {
-    Rotation = 45,
-}),
-
-Dialog = Color3.fromHex("#0B0B0D"),        -- Hitam pekat (netral, nyaman)
-Outline = Color3.fromHex("#3A1418"),       -- Border merah gelap
-Text = Color3.fromHex("#F2EAEA"),          -- Putih hangat (tidak silau)
-Placeholder = Color3.fromHex("#7A4A4A"),   -- Abu-merah pudar
-Background = Color3.fromHex("#070708"),    -- Background utama (super dark)
-Button = Color3.fromHex("#8B1E1E"),        -- Tombol merah tua
-Icon = Color3.fromHex("#A62626"),           -- Icon merah fokus
+    Name = "Royal Void",
+    Accent = WindUI:Gradient({
+        ["0"]   = { Color = Color3.fromHex("#FF3366"), Transparency = 0 },  
+        ["50"]  = { Color = Color3.fromHex("#1E90FF"), Transparency = 0 },  
+        ["100"] = { Color = Color3.fromHex("#9B30FF"), Transparency = 0 },  
+    }, {
+        Rotation = 45,
+    }),
+		
+    Dialog = Color3.fromHex("#0B0B0D"),         -- Latar hitam ke ungu gelap
+    Outline = Color3.fromHex("#3A1418"),        -- Pinggir biru Cerah
+    Text = Color3.fromHex("#F2EAEA"),           -- Putih ke ungu muda
+    Placeholder = Color3.fromHex("#7A4A4A"),    -- Ungu-merah pudar
+    Background = Color3.fromHex("#070708"),     -- Hitam pekat dengan nuansa ungu
+    Button = Color3.fromHex("#8B1E1E"),         -- Merah ke ungu neon
+    Icon = Color3.fromHex("#A62626")            -- Aksen biru
 })
+WindUI.TransparencyValue = 0.2
 
-WindUI.TransparencyValue = 0.15
 
 local Window = WindUI:CreateWindow({
     Title = "Vionix Hub | Fish It",
@@ -4986,6 +4985,7 @@ HookTab:Section({
     Opened = true
 
 })
+
 
 
 
